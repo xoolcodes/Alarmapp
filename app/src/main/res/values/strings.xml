@@ -1,0 +1,11 @@
+<resources>
+    <string name="keep_alarm_screen_open">Keep this screen open, then tap your paired card.</string>
+    <string name="wrong_card_hint">That is not your alarm card. Try the paired card.</string>
+    <string name="wrong_card_toast">Wrong card; the alarm is still on.</string>
+    <string name="alarm_heading">UP AND AT ’EM</string>
+    <string name="alarm_title">Good morning.</string>
+    <string name="alarm_instruction">Your alarm is on. Take a few steps and tap your paired card to turn it off.</string>
+    <string name="alarm_footer">THE CARD IS THE OFF SWITCH</string>
+    <string name="no_nfc_hardware">This phone does not have NFC hardware.</string>
+    <string name="enable_nfc_hint">Turn on NFC in your phone settings, then scan your card.</string>
+</resources>
